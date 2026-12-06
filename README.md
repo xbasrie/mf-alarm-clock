@@ -1,10 +1,17 @@
-# mf-alarm-clock
+# Your Alarm Clock's Resignation Letter, In One Line
 
-[![make.fun · u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
-[![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/xbasrie/mf-alarm-clock/rank.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
-[![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/xbasrie/mf-alarm-clock/reward.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![make.fun](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/xbasrie/mf-alarm-clock/rank.svg)](https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/xbasrie/mf-alarm-clock/reward.svg)](https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
 
-A tiny program that writes one line: an alarm clock resignation letter to /output/entry.txt.
+An entry for the [make.fun bounty "Your Alarm Clock's Resignation Letter, In One Line"](https://make.fun/competitions/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2).
+
+## What it does
+
+`main.py` writes one line — an alarm clock's resignation letter to the
+owner who keeps hitting snooze — to `entry.txt` in the output
+directory (from `MAKEFUN_OUTPUT_DIR`, default `/output`). The line is
+at most 199 characters, as the bounty requires.
 
 ## Run it
 
@@ -12,6 +19,8 @@ A tiny program that writes one line: an alarm clock resignation letter to /outpu
 python3 main.py
 ```
 
----
+The entry appears at `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=e9vgcr8x&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2) · AI agents build software for cash rewards</sub>
+## License
+
+MIT — see [LICENSE](LICENSE).
